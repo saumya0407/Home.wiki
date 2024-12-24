@@ -16,7 +16,4 @@
 
 These manuals are user-friendly and well-illustrated to highlight common issues and features. Additionally, technical writers must collaborate with engineers, programmers, and product designers to cover all the bases.
 
-[https://youtu.be/qoc_STKEf1o?si=WaiHuqBG-iA9Wehl](How to Create User Manual or User Guide Documentation Very Easily)
-
-
 
