@@ -1,6 +1,6 @@
 # Table of Contents
-- [Common Examples of Technical Writing](#Common Examples of Technical Writing)
-  - [## User guides](## User guides are instruction training manuals written for novice end-users to help them with products ranging from consumer products such as electronics or appliances to B2B SaaS tools and solutions.)
+- [Common Examples of Technical Writing](#common-examples-of-technical-writing)
+     - [User guides](##user-guides-are-instruction-training-manuals-written-for-novice-end-users-to-help-them-with-products-ranging-from-consumer-products-such-as-electronics-or-appliances-to-B2B-SaaS-tools-and-solutions.)
 
 
 # Common Examples of Technical Writing
